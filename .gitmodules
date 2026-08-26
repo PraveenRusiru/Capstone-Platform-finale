@@ -1,0 +1,6 @@
+[submodule "Platform"]
+	path = Platform
+	url = https://github.com/PraveenRusiru/Capstone-Project-Platform.git
+[submodule "Service"]
+	path = Service
+	url = https://github.com/PraveenRusiru/Capstone-Project-Service.git
